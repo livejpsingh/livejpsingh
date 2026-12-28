@@ -23,7 +23,7 @@ and my **[engineering blog & tutorials](https://livejpsingh.github.io/blog/)** <
 <br clear="right">
 <br>
 
-<a href="https://github.com/livejpsingh?tab=repositories"><img src="node-counter.svg" alt="29 public repositories"></a>
+<a href="https://github.com/livejpsingh?tab=repositories"><img src="node-counter.svg" alt="30 public repositories"></a>
 <a href="https://livejpsingh.github.io/"><img src="badge-portfolio.svg" alt="Portfolio"></a>
 <a href="https://livejpsingh.github.io/blog/java.html"><img src="badge-java.svg" alt="Java 25"></a>
 <a href="https://livejpsingh.github.io/blog/security.html"><img src="badge-security.svg" alt="Zero Trust"></a>
