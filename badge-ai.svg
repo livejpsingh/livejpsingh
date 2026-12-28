@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" width="88" height="31" role="img" aria-label="AI Agents">
+  <rect x="0.5" y="0.5" width="87" height="30" rx="2" fill="#162133" stroke="#56ccf2" stroke-width="1.2"/>
+  <rect x="2" y="2" width="84" height="12" fill="#56ccf2"/>
+  <text x="44" y="11" text-anchor="middle" fill="#071520" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="8.2" font-weight="bold" letter-spacing="0.8">AI·MCP</text>
+  <text x="44" y="24.5" text-anchor="middle" fill="#f0f6fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="8.6" font-weight="bold" letter-spacing="0.7">AGENTS</text>
+</svg>

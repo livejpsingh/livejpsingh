@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" width="88" height="31" role="img" aria-label="Zero Trust">
+  <rect x="0.5" y="0.5" width="87" height="30" rx="2" fill="#10242c" stroke="#3ddc97" stroke-width="1.2"/>
+  <rect x="2" y="2" width="84" height="12" fill="#3ddc97"/>
+  <text x="44" y="11" text-anchor="middle" fill="#071a14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="8.2" font-weight="bold" letter-spacing="0.8">0-TRUST</text>
+  <text x="44" y="24.5" text-anchor="middle" fill="#f0f6fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="8.6" font-weight="bold" letter-spacing="0.7">OIDC·PQC</text>
+</svg>
